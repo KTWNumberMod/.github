@@ -1,4 +1,4 @@
-# ![logo](./logo.svg)
+# ![logo](logo.svg)
 # The really ultra mod built off of Snail IDE
 > ### Meet `KTWNumberMod`
 
