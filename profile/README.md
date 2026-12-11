@@ -52,6 +52,6 @@ Designed for Engilsh, Spanish, Russian, Gaeilge, Japanese and Chinese speaking c
 
 KTWNumberMod是Snailshare的一个二次改版，截至目前，进行了不少的功能增加和修改，使您的编写速度快如闪电。
 
-KTWNumberMod正在持续更新，欢迎使用！
+KTWNumberMod正在持续更新，欢迎使用！(this is chinese cuz i got it from a scratch mod.)
 
 Elevate your creation.
